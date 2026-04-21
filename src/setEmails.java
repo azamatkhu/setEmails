@@ -7,7 +7,7 @@ public class setEmails {
         Set<String> emails = new HashSet<>();
         boolean programa = true;
 
-        // Mostamos menu graficamente para el usuario
+        // Mostramos menu graficamente para el usuario
         while (programa) {
             System.out.println("----------------------------------");
             System.out.println("1. Registrar un email nuevo");
